@@ -1,1 +1,3 @@
-Welcome to the Y10-Social-Media wiki!
+This Wiki is dedicated to tracking the progress of our group's scrums and our product
+
+
