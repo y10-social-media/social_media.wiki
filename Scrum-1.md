@@ -1,9 +1,14 @@
 These are our user stories at the end of Scrum 1
 # User Stories
 1. As a user, I want the website to be aesthetically pleasing, using colder colors for backgrounds and designs and nice fonts like Monospace so that users can enjoy a modern and minimalistic design.
+
 2. As a user, I want to have well-organized pages and design so I can easily access all the different pages by using a toolbar.
+
 3. As a web developer, I want to make an about page, so that the user can contact the developing team.
+
 4. As a web developer, I want to add a pop-up notification welcoming our potential users, so that they feel more comfortable using our website.
-5. As a sports fan, I want a website that contains articles from various sources so that I can get the latest news and different perspectives
+
+5. As a sports fan, I want a website that contains articles from various sources so that I can get the latest news and different perspectives.
+
 6. As a user, I want to post images with my response to fully express my opinion on the subject I'm passionate about.
 
