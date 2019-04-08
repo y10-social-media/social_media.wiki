@@ -14,3 +14,12 @@ These are our user stories at the end of Scrum 1
 
 # Burndown Chart
 ![](https://i.postimg.cc/kXkknYYn/Screen-Shot-2019-04-08-at-9-22-03-AM.png)
+
+# Daily Goals and Work Distribution
+
+1. Brainstorm the theme for the website
+2. Research iframe (Arman)
+3. Work on the nav bar (Guclu)
+4. Change the button design (Guclu)
+5. Work on the design (Guclu)
+6. Work on the wiki (Arman)
