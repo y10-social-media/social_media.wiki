@@ -8,9 +8,11 @@ These are our user stories at the end of Scrum 1
 
 4. As a web developer, I want to add a pop-up notification that notifies the user that his comment was posted **(DONE)**
 
-5. As a sports fan, I want a website that contains articles from various sources so that I can get the latest news and different perspectives.
+5. As a sports fan, I want a website that contains articles from various trusted sources so that I can get the latest news and different perspectives.
 
 6. As a user, I want to post images with my response to fully express my opinion on the subject I'm passionate about.
+
+Target audience, 14-year-old teen to a 30-year-old adult interested in sports
 
 # Burndown Chart
 ![](https://i.postimg.cc/kXkknYYn/Screen-Shot-2019-04-08-at-9-22-03-AM.png)
@@ -23,3 +25,6 @@ These are our user stories at the end of Scrum 1
 4. Change the button design (Guclu)
 5. Work on the design (Guclu)
 6. Work on the wiki (Arman)
+
+# Scrum Reflection
+Starting off strong on a Monday morning, Guclu and I finalized the theme of our website during our scrum meeting, a sports news aggregator website with a comment section that supports images. 
