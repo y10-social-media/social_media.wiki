@@ -6,7 +6,7 @@ These are our user stories at the end of Scrum 1
 
 3. As a web developer, I want to make an about page, so that the user can contact the developing team.
 
-4. As a web developer, I want to add a pop-up notification that notifies the user that his comment was posted**(DONE)**
+4. As a web developer, I want to add a pop-up notification that notifies the user that his comment was posted **(DONE)**
 
 5. As a sports fan, I want a website that contains articles from various sources so that I can get the latest news and different perspectives.
 
