@@ -27,4 +27,4 @@ Target audience, 14-year-old teen to a 30-year-old adult interested in sports
 6. Work on the wiki (Arman)
 
 # Scrum Reflection
-Starting off strong on a Monday morning, Guclu and I finalized the theme of our website during our scrum meeting, a sports news aggregator website with a comment section that supports images. 
+Starting off strong on a Monday morning, Guclu and I finalized the theme of our website during our scrum meeting, a sports news aggregator website with a comment section that supports images. We decided to discuss this idea with Mr.Hoel. He has approved our idea gave us some tips and guided us to resources and tags we should use. He has also commented that this is something "we would be proud of" by the end.  After a motivational conversation, we have worked hard and added 2 additional user stories and a target audience for our website. After finally choosing an idea for the website, we can now fully focus our attention on its execution. 
