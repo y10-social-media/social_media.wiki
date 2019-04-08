@@ -12,3 +12,5 @@ These are our user stories at the end of Scrum 1
 
 6. As a user, I want to post images with my response to fully express my opinion on the subject I'm passionate about.
 
+# Burndown Chart
+![](https://i.postimg.cc/kXkknYYn/Screen-Shot-2019-04-08-at-9-22-03-AM.png)
