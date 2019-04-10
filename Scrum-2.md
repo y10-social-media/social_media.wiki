@@ -16,7 +16,7 @@ These are our user stories at the end of Scrum 2
 Target audience, 14-year-old teen to a 30-year-old adult interested in sports
 
 # Burndown Chart
-![](https://i.postimg.cc/8Pdw8ckG/12312312413.png)
+![](https://i.postimg.cc/G28tY4gs/3.png)
 
 # Daily Goals and Work Distribution
 
