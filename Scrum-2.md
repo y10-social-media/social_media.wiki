@@ -12,7 +12,6 @@ These are our user stories at the end of Scrum 2
 
 6. As a user, I want to post images with my response to fully express my opinion on the subject I'm passionate about. **(DONE)**
 
-
 Target audience, 14-year-old teen to a 30-year-old adult interested in sports
 
 # Burndown Chart
@@ -20,11 +19,11 @@ Target audience, 14-year-old teen to a 30-year-old adult interested in sports
 
 # Daily Goals and Work Distribution
 
-1. Brainstorm the theme for the website
+1. Improve the looks of the website
 2. Continue working on the nav bar (Guclu)
 3. Work on the CSS and JavaScript (Guclu)
 4. Work on the wiki (Arman)
 5. Find more design solutions and generate more user stories (Arman)
 
-
-
+# Scrum Reflection
+Working under the immense time pressure of a short 45-minute class, Guclu and I made a plan during a scrum meeting and distributed the work to match our strengths. Guclu worked restlessly the whole class on adding new CSS and JavaScript code into our application, as well as started working on an about page for our website
