@@ -1,8 +1,8 @@
 These are our user stories at the end of Scrum 2
 # User Stories
-1. As a user, I want the website to be aesthetically pleasing, using colder colors for backgrounds and designs and nice fonts like Monospace so that users can enjoy a modern and minimalistic design.**(DONE)**
+1. As a user, I want the website to be aesthetically pleasing, using colder colors for backgrounds and designs and nice fonts like Helvetica so that users can enjoy a modern and minimalistic design.**(DONE)**
 
-2. As a user, I want to have well-organized pages and design so I can easily access all the different pages by using a navbar.**(DONE)**
+2. As a user, I want to have well-organized pages and design so I can easily access all the different pages by using a navbar.**(RE-WORKED AND IMPROVE)**
 
 3. As a web developer, I want to make an about page, so that the user can contact the developing team.
 
@@ -14,6 +14,17 @@ These are our user stories at the end of Scrum 2
 
 
 Target audience, 14-year-old teen to a 30-year-old adult interested in sports
+
+# Burndown Chart
+![](https://i.postimg.cc/8Pdw8ckG/12312312413.png)
+
+# Daily Goals and Work Distribution
+
+1. Brainstorm the theme for the website
+2. Continue working on the nav bar (Guclu)
+3. Work on the CSS and JavaScript (Guclu)
+4. Work on the wiki (Arman)
+5. Find more design solutions and generate more user stories (Arman)
 
 
 
