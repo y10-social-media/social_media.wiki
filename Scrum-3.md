@@ -22,3 +22,6 @@ Target audience, 14-year-old teen to a 30-year-old adult interested in sports
 2. Find sports websites that work in iframe (Arman)
 3. Make about page (Guclu)
 4. Find attributes that work with iframe (Arman)
+
+# Scrum Reflection
+After brainstorming on more ideas in between the classes, going as late as 11 pm at some nights, Guclu and I already knew what to work on right away. After a brief stand-up meeting, we have split the work, Guclu made a website page for every sport covered in our Social Media as well as work on About and Home pages, meanwhile I was doing more research on iframe 
