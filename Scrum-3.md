@@ -13,3 +13,12 @@ These are our user stories at the end of Scrum 2
 6.As a user, I want to post images with my response to fully express my opinion on the subject I'm passionate about. **(DONE)**
 
 Target audience, 14-year-old teen to a 30-year-old adult interested in sports
+
+# Burndown Chart
+![](https://i.postimg.cc/W4QHg0kr/Scrum3.png)
+
+# Daily Goals and Work Distribution
+1. Make pages for all of the sports (Guclu)
+2. Find sports websites that work in iframe (Arman)
+3. Make about page (Guclu)
+4. Find attributes that work with iframe (Arman)
