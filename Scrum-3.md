@@ -25,3 +25,6 @@ Target audience, 14-year-old teen to a 30-year-old adult interested in sports
 
 # Scrum Reflection
 After brainstorming on more ideas in between the classes, going as late as 11 pm at some nights, Guclu and I already knew what to work on right away. After a brief stand-up meeting, we have split the work, Guclu made website pages for every sport covered in our Social Media as well as work on About and Home pages, meanwhile I was doing more research on iframe and made a list of sports website that support iframe. This class we got a bit overwhelmed with work and weren't able to finish it all, but we will keep working hard outside of class to guarantee the delivery of the best product we can come up with.
+
+# Website after Scrum 2
+![](https://i.postimg.cc/BnbP0Td2/web.png)
