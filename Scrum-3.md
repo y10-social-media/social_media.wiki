@@ -1,4 +1,4 @@
-These are our user stories at the end of Scrum 2
+These are our user stories at the end of Scrum 3
 # User Stories
 1.As a user, I want the website to be aesthetically pleasing, using colder colors for backgrounds and designs and nice fonts like Helvetica so that users can enjoy a modern and minimalistic design.**(DONE)**
 
