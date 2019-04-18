@@ -26,5 +26,5 @@ Target audience, 14-year-old teen to a 30-year-old adult interested in sports
 # Scrum Reflection
 After completing most of the work planned for this Sprint, Guclu and I decided that it is time for the finishing touches. Guclu was polishing the rest of the pages with his first-class knowledge of CSS and Java-Script as well as continued on working with buttons for the About and Home pages. Meanwhile, I finished with the list of websites that support iFrame and started working on a presentation. Throughout the class, we continued to stay on task despite it is being a P4 and our noisy classmates distracting us. We are looking forward with an optimistic mindset and cannot wait till the next class so we can work more on the code.
 
-# Website after Scrum 3
+# Website after Scrum 4
 ![](https://i.postimg.cc/BnbP0Td2/web.png)
