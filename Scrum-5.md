@@ -1,4 +1,4 @@
-These are our user stories at the end of Scrum 4
+These are our user stories at the end of Scrum 5
 # User Stories
 1.As a user, I want the website to be aesthetically pleasing, using colder colors for backgrounds and designs and nice fonts like Helvetica so that users can enjoy a modern and minimalistic design.**(DONE)**
 
@@ -18,10 +18,9 @@ Target audience, 14-year-old teen to a 30-year-old adult interested in sports
 ![](https://i.postimg.cc/Twpdt0T0/Scrum-4.png)
 
 # Daily Goals and Work Distribution
-1.Finishing all the pages (Guclu)
-2.Add more CSS to buttons (Guclu)
-3.Finishing Research on Iframe (Arman)
-4.Start working on a presentation (Arman)
+1. Implement iframe. (Guclu)
+2. Finish the about page. (Guclu)
+3. Work on the presentation. (Arman)
 
 # Scrum Reflection
 After completing most of the work planned for this Sprint, Guclu and I decided that it is time for the finishing touches. Guclu was polishing the rest of the pages with his first-class knowledge of CSS and Java-Script as well as continued on working with buttons for the About and Home pages. Meanwhile, I finished with the list of websites that support iFrame and started working on a presentation. Throughout the class, we continued to stay on task despite it is being a P4 and our noisy classmates distracting us. We are looking forward with an optimistic mindset and cannot wait till the next class so we can work more on the code.
