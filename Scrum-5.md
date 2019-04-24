@@ -15,7 +15,7 @@ These are our user stories at the end of Scrum 5
 Target audience, 14-year-old teen to a 30-year-old adult interested in sports
 
 # Burndown Chart
-![](https://i.postimg.cc/vBy6WRVT/S5.png)
+![](https://i.postimg.cc/Dy05WshD/S5.png)
 
 # Daily Goals and Work Distribution
 1. Implement iframe. (Guclu)
