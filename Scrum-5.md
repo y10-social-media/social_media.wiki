@@ -8,7 +8,7 @@ These are our user stories at the end of Scrum 5
 
 4.As a web developer, I want to add a pop-up notification that notifies the user that his comment was posted **(DONE)**
 
-5.As a sports fan, I want a website that contains articles from various trusted sources so that I can get the latest news and different perspectives.
+5.As a sports fan, I want a website that contains articles from various trusted sources so that I can get the latest news and different perspectives. **(DONE)**
 
 6.As a user, I want to post images with my response to fully express my opinion on the subject I'm passionate about. **(DONE)**
 
