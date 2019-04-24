@@ -19,8 +19,11 @@ Target audience, 14-year-old teen to a 30-year-old adult interested in sports
 
 # Daily Goals and Work Distribution
 1.Finishing all the pages (Guclu)
+
 2.Add more CSS to buttons (Guclu)
+
 3.Finishing Research on Iframe (Arman)
+
 4.Start working on a presentation (Arman)
 
 # Scrum Reflection
