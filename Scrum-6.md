@@ -24,7 +24,7 @@ Target audience, 14-year-old teen to a 30-year-old adult interested in sports
 4. Finish Wiki (Arman)
 5. Final Bugfix (Guclu)
 # Scrum Reflection
-Our last scrum was a period 3, although not a lot of time, half of the day boys were gone for the Norval trip, which allowed us to put our maximum effort without being distracted. Guclu has worked hard on the website during the long weekend and was finishing up with the iframe and the about page. Meanwhile, I was nearly done with the presentation and was waiting for Guclu to approve it.  
+Our last scrum was a period 3, although not a lot of time, half of the day boys were gone for the Norval trip, which allowed us to put our maximum effort without being distracted. Guclu has worked hard on the website during the long weekend and was finishing up with the iframe and the about page. Meanwhile, I was nearly done with the presentation and was waiting for Guclu to approve it. The only feature that we couldn't add was the reversed chat so that the replies would show from newest to oldest. Guclu was working with Mr.Hoel to implement it into our website but we decided that we should work on it next sprint. Overall, after looking at the screenshots of our website from the first scrum and looking at our website now, we can see that we did a great job and made something great. We are excited about the next sprint as we have a lot of ideas that would make our site even better.
 
 # Website after Scrum 6
 ![](https://i.postimg.cc/BnbP0Td2/web.png)
